@@ -1,0 +1,5 @@
+=== java ===
+java:17.0.17-tem:CURRENT
+java:21.0.2-graalce
+=== maven ===
+maven:3.9.11:CURRENT
